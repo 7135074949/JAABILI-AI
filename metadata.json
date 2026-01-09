@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Jabili AI",
+  "description": "A moon-themed emotional and knowledge companion providing comfort and wisdom under the moonlight.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
